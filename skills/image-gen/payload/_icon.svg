@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- image-gen 技能图标：左「提示词文本」→ 右「画框」，与 speech-to-text / sounds-gen 同规格 -->
+  <rect width="1024" height="1024" rx="228" fill="#F2542D"/>
+  <!-- 文本：三行圆头横条，末行收短（与 voice 左侧文本同几何） -->
+  <g fill="#FFFFFF">
+    <rect x="160" y="399" width="370" height="42" rx="21"/>
+    <rect x="160" y="491" width="370" height="42" rx="21"/>
+    <rect x="160" y="583" width="236" height="42" rx="21"/>
+  </g>
+  <!-- 画框：描边式圆角方框（外白 + 内挖底色），框宽 42 与文本行同粗 -->
+  <rect x="494" y="327" width="370" height="370" rx="76" fill="#FFFFFF"/>
+  <rect x="536" y="369" width="286" height="286" rx="34" fill="#F2542D"/>
+  <!-- 山：实心白，山脚留 24 不粘连边框 -->
+  <path d="M 566 631 L 652 492 L 700 560 L 746 508 L 792 631 Z" fill="#FFFFFF"/>
+  <!-- 太阳：右上角圆点 -->
+  <circle cx="745" cy="428" r="31" fill="#FFFFFF"/>
+</svg>
